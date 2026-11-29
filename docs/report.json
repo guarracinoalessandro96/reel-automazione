@@ -1,23 +1,9 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "reel_analizzati": 0,
- "facebook": {
-  "reel": 2,
-  "riproduzioni": 0,
-  "media": 0.0,
-  "ultimi": [
-   {
-    "quando": "2026-10-29T21:00",
-    "riproduzioni": 0
-   },
-   {
-    "quando": "2026-10-29T23:00",
-    "riproduzioni": 0
-   }
-  ]
- },
+ "facebook": null,
  "instagram": {
-  "reel": 23,
+  "reel": 13,
   "con_musica_instagram": 0,
   "views": 0,
   "salvati": 0,
