@@ -304,11 +304,15 @@
    }
   },
   "2026-12-02": {
-   "invio": {
-    "da": "github",
-    "ora": "2026-12-02T08:03:39+01:00",
-    "giro": "github-46829527106-1d679d"
-   }
+   "inviato": "08:03",
+   "da": "github",
+   "numeri": {
+    "YouTube": null,
+    "Instagram": 67,
+    "Facebook": 0,
+    "TikTok": null
+   },
+   "youtube_totale": 284499
   }
  },
  "pc_dal": "2026-11-07",
