@@ -315,11 +315,15 @@
    "youtube_totale": 284499
   },
   "2026-12-03": {
-   "invio": {
-    "da": "github",
-    "ora": "2026-12-03T09:26:15+01:00",
-    "giro": "github-47066451543-67dfa1"
-   }
+   "inviato": "09:26",
+   "da": "github",
+   "numeri": {
+    "YouTube": 3,
+    "Instagram": 0,
+    "Facebook": 0,
+    "TikTok": null
+   },
+   "youtube_totale": 284502
   }
  },
  "pc_dal": "2026-11-07",
