@@ -326,11 +326,15 @@
    "youtube_totale": 284502
   },
   "2026-12-07": {
-   "invio": {
-    "da": "pc",
-    "ora": "2026-12-07T15:26:52+01:00",
-    "giro": "pc-11644-a882c5"
-   }
+   "inviato": "15:27",
+   "da": "pc",
+   "numeri": {
+    "YouTube": 88,
+    "Instagram": 11,
+    "Facebook": 0,
+    "TikTok": null
+   },
+   "youtube_totale": 284590
   }
  },
  "pc_dal": "2026-11-07",
